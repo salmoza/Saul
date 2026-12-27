@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="mobile/assets/images/icon.png" alt="Smart Study Advisor logo" width="72" height="72" />
+<img src="mobile/assets/images/logo.svg" alt="Saul logo" width="84" height="84" />
 
 # Saul
 

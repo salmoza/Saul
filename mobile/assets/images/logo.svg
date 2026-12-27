@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Saul logo">
+  <rect x="0" y="0" width="256" height="256" rx="56" fill="#0B0B0B" />
+  <rect x="8" y="8" width="240" height="240" rx="48" fill="none" stroke="#242016" stroke-width="2" />
+
+  <!-- Gold balance scale with academic base -->
+  <g fill="none" stroke="#EAB646" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Center pillar -->
+    <line x1="128" y1="62" x2="128" y2="176" />
+    <!-- Top finial ring -->
+    <circle cx="128" cy="54" r="7" fill="#EAB646" stroke="none" />
+    <!-- Crossbeam -->
+    <path d="M70 86 Q128 74 186 86" />
+    <!-- Left pan chains -->
+    <path d="M70 86 L50 132 M70 86 L90 132" stroke-width="6" />
+    <!-- Left pan -->
+    <path d="M46 132 Q70 156 94 132 Z" fill="#EAB646" stroke="none" />
+    <!-- Right pan chains -->
+    <path d="M186 86 L166 132 M186 86 L206 132" stroke-width="6" />
+    <!-- Right pan -->
+    <path d="M162 132 Q186 156 210 132 Z" fill="#EAB646" stroke="none" />
+    <!-- Open book base -->
+    <path d="M84 192 Q106 178 128 188 Q150 178 172 192" stroke-width="10" />
+    <line x1="94" y1="204" x2="162" y2="204" stroke-width="8" />
+  </g>
+</svg>
