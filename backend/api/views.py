@@ -1,19 +1,13 @@
 import json
 
+from rest_framework import status
 from rest_framework.decorators import api_view
 from rest_framework.response import Response
-from rest_framework import status
-from .models import Course, Major
-from .serializer import CourseSerializer, MajorSerializer
-from .prolog_engine import get_recommendations
+
 from .ai_is_calling import get_ai_recommended_courses
-from google import genai
-from google.genai import types
-
-import os
-from dotenv import load_dotenv
-
-from django.conf import settings
+from .models import Course, Major
+from .prolog_engine import get_recommendations
+from .serializer import MajorSerializer
 
 
 

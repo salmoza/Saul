@@ -1,6 +1,7 @@
 django>=4.2,<5.0
 djangorestframework
 django-environ
+django-cors-headers
 python-dotenv
 pyswip
 google-genai

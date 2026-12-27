@@ -16,7 +16,7 @@ def get_ai_recommended_courses(request):
     prompt = build_prompt(major,liked_courses,completed_courses,preferred_difficulty,prerequisites)
 
     response = client.models.generate_content(
-        model="models/gemini-2.5-flash",
+        model="models/gemini-3.5-flash-lite",
         contents=prompt
     )
 
