@@ -28,6 +28,11 @@ Course recommendation app built with Django, SWI-Prolog, Google Gemini, and Expo
 
 Students pick a major, mark the topics they enjoy and the courses they have already passed, and optionally set a preferred difficulty. The app recommends unlocked next courses through two separate backends: a deterministic SWI-Prolog inference engine and a Google Gemini (`gemini-3.5-flash-lite`) pipeline that reads the prerequisite graph from SQLite.
 
+## Demo
+
+https://github.com/user-attachments/assets/058ef57e-0dfa-432e-80fc-efe5a81e0f0b
+
+
 ## Architecture and stack
 
 The Expo app (iOS, Android, and Web) talks to a single Django REST server over HTTP. Django serves catalog queries from SQLite (`25` majors, `550` courses, `62` topics) and routes recommendation requests either to SWI-Prolog via `pyswip` or to the Gemini API via `google-genai`.
